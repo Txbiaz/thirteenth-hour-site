@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; font-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; manifest-src 'none'; worker-src 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<meta name="color-scheme" content="light dark">
+<title>Thirteenth Hour · Intern</title>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<noscript><p class="wrap">Diese Seite braucht JavaScript, weil die Inhalte erst in deinem Browser entschlüsselt werden.</p></noscript>
+<main id="gate" class="gate">
+  <div class="gate-card">
+    <div class="eyebrow">Interner Projektbereich</div>
+    <h1>Thirteenth Hour</h1>
+    <p>Die Inhalte dieser Seite sind verschlüsselt. Gib das Projekt-Passwort ein, um sie zu öffnen.</p>
+    <form id="gate-form" class="gate-form" novalidate>
+      <label for="pw">Passwort</label>
+      <input id="pw" name="pw" type="password" autocomplete="current-password" spellcheck="false" required>
+      <label class="gate-check" for="remember"><input type="checkbox" id="remember"> In diesem Tab angemeldet bleiben</label>
+      <button class="btn" id="unlock" type="submit">Entsperren</button>
+      <div class="gate-msg" id="gate-msg" role="status" aria-live="polite"></div>
+    </form>
+    <p class="gate-foot">Die Entschlüsselung läuft nur in deinem Browser (AES-256-GCM, Schlüssel per PBKDF2-SHA-256). Das Passwort wird nirgendwohin gesendet.</p>
+  </div>
+</main>
+<div id="app" hidden></div>
+</body>
+</html>
